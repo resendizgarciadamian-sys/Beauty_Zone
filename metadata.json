@@ -1,0 +1,6 @@
+{
+  "name": "BEAUTY ZONE",
+  "description": "Tu belleza, en un solo lugar. Plataforma digital para conectar clientes con profesionales y establecimientos de belleza.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
